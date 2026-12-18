@@ -1,3 +1,23 @@
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakeline-weschenfelder)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jk_weschenfelder/)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/jakelinweschen/projects)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-121315?style=for-the-badge&logo=googlechrome&logoColor=C9A86A)](https://jakeline-weschenfelder-product-manager-ux-ui-enge.ai.studio/)
+[![Sobre](https://img.shields.io/badge/Sobre_mim-C9A86A?style=for-the-badge&logo=github&logoColor=121315)](https://jkweschenfelder.github.io/sobre.html)
+
+[![Govtech](https://img.shields.io/badge/Govtech-0F766E?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
+[![CliniPro](https://img.shields.io/badge/CliniPro-14B8A6?style=for-the-badge)](https://clinipro-sa-de.ai.studio/)
+[![DobraControle](https://img.shields.io/badge/DobraControle-F97316?style=for-the-badge)](https://dobracontrole.ai.studio/)
+[![ContrataJusto](https://img.shields.io/badge/ContrataJusto-EAB308?style=for-the-badge&logoColor=121315)](https://contratajusto.ai.studio/)
+[![AgroCusto](https://img.shields.io/badge/AgroCusto-65A30D?style=for-the-badge)](https://agrocusto.ai.studio/)
+[![CRM Kanban](https://img.shields.io/badge/CRM_Kanban-8B5CF6?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
+[![TaxAI](https://img.shields.io/badge/TaxAI-2563EB?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
+[![AuraAI](https://img.shields.io/badge/AuraAI-A78BFA?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
+[![AgendaFlow](https://img.shields.io/badge/AgendaFlow-22C55E?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
+
+</div>
+
 # Jakeline Weschenfelder
 
 **Ideia boa não basta. Eu transformo em produto que vende.**
