@@ -4,6 +4,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jk_weschenfelder/)
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/jakelinweschen/projects)
 [![Portfólio](https://img.shields.io/badge/%E2%9A%9C%EF%B8%8F_Portf%C3%B3lio-121315?style=for-the-badge)](https://jakeline-weschenfelder-product-manager-ux-ui-enge.ai.studio/)
+[![Newsletter](https://img.shields.io/badge/Newsletter-121315?style=for-the-badge&logo=substack&logoColor=C9A86A)](https://jkweschenfelder.github.io/newsletter.html)
 [![Sobre](https://img.shields.io/badge/Sobre_mim-C9A86A?style=for-the-badge&logo=github&logoColor=121315)](https://jkweschenfelder.github.io/sobre.html)
 
 [![Govtech](https://img.shields.io/badge/Govtech-0F766E?style=for-the-badge)](https://www.behance.net/jakelinweschen/projects)
