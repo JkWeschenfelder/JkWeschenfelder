@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="https://pps.services.adobe.com/api/profile/F2AF15D0659F41400A495C3D@AdobeID/image/1b86884d-acb8-4553-88a1-e9611a74f798/276" width="180" alt="Jakeline Weschenfelder">
-
-</div>
-
 # Jakeline Weschenfelder
 
 **Ideia boa não basta. Eu transformo em produto que vende.**
