@@ -27,9 +27,9 @@
 Product Owner · Product Manager · Product Designer — Boa Vista do Buricá, RS, Brasil · Remoto (Brasil & Global)
 Português nativo · English fluent
 
-Crio produtos digitais próprios, da descoberta do problema ao MVP pronto para testar e vender. Hoje são **12 produtos próprios**, em saúde, indústria, agronomia, recrutamento, finanças e governo.
+Crio produtos digitais próprios, da descoberta do problema ao MVP pronto para testar e vender. Hoje são **16 produtos próprios, incluindo livros**, em saúde, indústria, agronomia, recrutamento, finanças e governo.
 
-*I build my own digital products, from problem discovery to an MVP ready to test and sell. There are now **12 products of my own**, across health, industry, agriculture, recruitment, finance and government.*
+*I build my own digital products, from problem discovery to an MVP ready to test and sell. There are now **16 products of my own, including books**, across health, industry, agriculture, recruitment, finance and government.*
 
 ## Produtos próprios / My products
 
@@ -45,6 +45,8 @@ Crio produtos digitais próprios, da descoberta do problema ao MVP pronto para t
 10. **AgendaFlow** — agenda com Kanban e sincronização
 11. **Gestão de Faturas** — faturas recorrentes e prevenção de cortes
 12. **Aluguel de Bicicletas** — micromobilidade
+13. **FabriAdm** – agenda de produção, custo por peça, manutenção preventiva e refugo para a fábrica pequena · https://fabriadm.ai.studio
+14–16. **Livros** – publicados na UICLAP
 
 ## Onde me encontrar / Find me
 
