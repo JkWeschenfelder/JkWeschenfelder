@@ -89,3 +89,5 @@ Today that's **18 products of my own (15 digital products + 3 published books)**
 📩 **Contato:** [LinkedIn](https://www.linkedin.com/in/jakeline-weschenfelder) · [Instagram](https://www.instagram.com/jk_weschenfelder/) · [Behance](https://www.behance.net/jakelinweschen/projects)
 
 </div>
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JakelineWe30181)
+[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/jkbsky93.bsky.social)
